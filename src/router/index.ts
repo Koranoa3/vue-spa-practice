@@ -9,6 +9,11 @@ const router = createRouter({
       component: () => import('@/views/ProfileSelectView.vue'),
     },
     {
+      path: '/profile-edit',
+      name: 'profile-edit',
+      component: () => import('@/views/ProfileEditView.vue'),
+    },
+    {
       path: '/settings',
       name: 'settings',
       component: () => import('@/views/SettingsView.vue'),
